@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-section">
+            <h1 class="title">Weather Forecast</h1>
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city name..." value="agra">
+                <input type="number" id="daysInput" min="1" max="7" value="2" placeholder="Days">
+                <button id="searchBtn">Search</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+
+        <div id="weatherContent" class="weather-content hidden">
+            <div class="current-weather">
+                <div class="location-info">
+                    <h2 id="cityName"></h2>
+                    <p id="regionCountry"></p>
+                </div>
+                <div class="current-temp">
+                    <div id="weatherIcon"></div>
+                    <div class="temp-display">
+                        <span id="currentTemp"></span>
+                        <span class="temp-unit">°C</span>
+                    </div>
+                    <p id="condition" class="condition"></p>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3 class="forecast-title">Daily Forecast</h3>
+                <div id="forecastCards" class="forecast-cards"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="weather-icons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
